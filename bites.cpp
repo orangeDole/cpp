@@ -50,7 +50,7 @@ break;
 case 0:
 std::cout<<"type values a , b "<<std::endl;
 std::cin >> val1 >> val2;
-pointer =&add;
+pointer =&minus;
 std::cout<<pointer(val1,val2)<<std::endl;
 break;
 }
